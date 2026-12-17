@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ForwardType.proto";
+import "Vector.proto";
+
+// CmdId: 4395
+message EvtAvatarUpdateFocusNotify {
+  uint32 entity_id = 7;
+  Vector focus_forward = 14;
+  ForwardType forward_type = 15;
+}

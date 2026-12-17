@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "PlayerRTTInfo.proto";
+
+// CmdId: 9350
+message WorldPlayerRTTNotify {
+  repeated PlayerRTTInfo player_rtt_list = 7;
+}

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message VintageMarketStoreInfo {
+  uint32 store_id = 1;
+  uint32 slot_count = 2;
+  repeated uint32 MOEDDCJEPOA = 3;
+  repeated uint32 LBCMDKEKMED = 4;
+  repeated uint32 HMHLGENIHIE = 5;
+}

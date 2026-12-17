@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ACFDPNNAEKI.proto";
+import "CEIONOFEPCJ.proto";
+import "DLENMHOALJA.proto";
+import "EIEMBDNKJGG.proto";
+import "KBGOHBPOIBC.proto";
+import "PFKJMIKKBNA.proto";
+
+message _AkaFesDetailInfo {
+  ACFDPNNAEKI DMMNOIPGLGG = 1;
+  DLENMHOALJA FIMIJDPMMGK = 2;
+  CEIONOFEPCJ IDBKOBDDENB = 3;
+  KBGOHBPOIBC OPHJOIHAGND = 4;
+  EIEMBDNKJGG BDKLPCBKMKM = 5;
+  PFKJMIKKBNA KGCJHKFEAFA = 6;
+}

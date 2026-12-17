@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ItemParam.proto";
+
+// CmdId: 3250
+message TakeCompoundOutputRsp {
+  int32 retcode = 4;
+  repeated ItemParam item_list = 10;
+  repeated int32 unknown_list = 14;
+}

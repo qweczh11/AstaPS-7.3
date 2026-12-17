@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Item.proto";
+import "StoreType.proto";
+
+// CmdId: 28546
+message PlayerStoreNotify {
+  StoreType store_type = 2;
+  uint32 weight_limit = 10;
+  repeated Item item_list = 14;
+}

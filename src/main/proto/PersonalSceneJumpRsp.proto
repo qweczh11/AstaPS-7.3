@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+// CmdId: 4036
+message PersonalSceneJumpRsp {
+  uint32 dest_scene_id = 6;
+  Vector dest_pos = 7;
+  int32 retcode = 8;
+}

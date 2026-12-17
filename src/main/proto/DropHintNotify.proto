@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+// CmdId: 20454
+message DropHintNotify {
+  uint32 entity_id = 2;
+  repeated uint32 item_id_list = 7;
+  Vector rotation = 11;
+  Vector position = 12;
+  bool JNBBFPLHEJG = 15;
+}

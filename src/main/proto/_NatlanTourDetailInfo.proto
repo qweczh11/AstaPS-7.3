@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HLFIOAHEKAJ.proto";
+import "MNHDDHEOJMK.proto";
+import "Uint32Pair.proto";
+
+message _NatlanTourDetailInfo {
+  message ExploreInfo {
+    message LevelInfoEntry {
+      uint32 level_id = 7;
+      bool MFBOHOAIDOA = 9;
+      bool is_open = 14;
+    }
+    repeated _NatlanTourDetailInfo.ExploreInfo.LevelInfoEntry level_info_list = 2;
+    repeated Uint32Pair MKLFFDJGGPN = 9;
+    repeated uint32 GAEFMCNJBIO = 11;
+  }
+  HLFIOAHEKAJ OPNDFLFHEMM = 2;
+  _NatlanTourDetailInfo.ExploreInfo explore_info = 7;
+  MNHDDHEOJMK CBEGLLLHGLM = 11;
+}

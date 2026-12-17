@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _GainBuffSettleInfo {
+  uint32 score = 3;
+  uint32 level_id = 4;
+  uint32 difficulty = 5;
+  bool is_new_record = 7;
+}

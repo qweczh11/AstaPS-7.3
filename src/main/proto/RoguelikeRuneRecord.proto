@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message RoguelikeRuneRecord {
+  uint32 JDNEACKABBN = 1;
+  uint32 GMDJIAHBBOP = 2;
+  uint32 MMEGKDLJDMP = 3;
+}

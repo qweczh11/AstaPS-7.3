@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LunchBoxData.proto";
+
+// CmdId: 23096
+message SetUpLunchBoxWidgetRsp {
+  LunchBoxData lunch_box_data = 7;
+  int32 retcode = 11;
+}

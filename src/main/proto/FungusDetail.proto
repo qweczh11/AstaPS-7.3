@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message FungusDetail {
+  uint32 fungus_id = 1;
+  uint32 name_id = 2;
+  bool is_cultivate = 3;
+  uint32 IGEGIDKBPNG = 4;
+  uint32 PIJLEJHFBAG = 5;
+}

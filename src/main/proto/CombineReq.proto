@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 20213
+message CombineReq {
+  uint32 combine_id = 4;
+  uint64 avatar_guid = 10;
+  uint32 combine_count = 13;
+}

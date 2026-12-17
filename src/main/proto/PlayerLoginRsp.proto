@@ -1,0 +1,60 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BMAAOINLOLE.proto";
+import "BlockInfo.proto";
+import "FeatureBlockInfo.proto";
+import "IIADFDGFAAP.proto";
+import "KFLLFCAOMLF.proto";
+import "ResVersionConfig.proto";
+import "ShortAbilityHashPair.proto";
+import "StopServerInfo.proto";
+
+// CmdId: 24411
+message PlayerLoginRsp {
+  int32 retcode = 1;
+  string game_biz = 3;
+  uint32 client_data_version = 4;
+  bytes player_data = 5;
+  bool is_relogin = 6;
+  map<string, int32> ability_hash_map = 8;
+  bool HACHMDGFPDC = 9;
+  uint32 client_silence_data_version = 10;
+  uint64 login_rand = 11;
+  bool OIOHLNDKCLL = 12;
+  uint32 target_uid = 13;
+  int32 ability_hash_code = 14;
+  uint32 DJINKGNBGMK = 15;
+  StopServerInfo stop_server = 97;
+  repeated ShortAbilityHashPair short_ability_hash_map = 139;
+  ResVersionConfig next_res_version_config = 222;
+  uint32 platform_type = 422;
+  bool is_transfer = 423;
+  uint32 target_home_owner_uid = 453;
+  bool is_data_need_relogin = 495;
+  bool GCNANLIEAJN = 593;
+  string client_silence_md5 = 604;
+  map<uint32, BlockInfo> block_info_map = 666;
+  string register_cps = 683;
+  ResVersionConfig res_version_config = 936;
+  string client_md5 = 952;
+  repeated FeatureBlockInfo feature_block_info_list = 991;
+  uint32 JHEPOKMDGOH = 1003;
+  bool DLLJKGJILDD = 1015;
+  KFLLFCAOMLF CIGAAJFEOMJ = 1054;
+  bool is_audit = 1175;
+  string next_resource_url = 1215;
+  bool AGCBCAJJBCB = 1229;
+  string client_silence_version_suffix = 1251;
+  IIADFDGFAAP HGMCNPLBCHM = 1291;
+  string client_version_suffix = 1477;
+  map<uint64, BMAAOINLOLE> BGKHEPIDDPF = 1478;
+  string birthday = 1536;
+  uint32 GFBICNGHEAJ = 1587;
+  bool CEEPECHMCPE = 1800;
+  string msg = 1817;
+  string country_code = 1821;
+  bytes sc_info = 1828;
+  double total_tick_time = 1932;
+}

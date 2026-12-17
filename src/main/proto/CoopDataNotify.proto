@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CoopChapter.proto";
+
+// CmdId: 92
+message CoopDataNotify {
+  uint32 cur_coop_point = 3;
+  repeated CoopChapter chapter_list = 5;
+  bool is_have_progress = 6;
+  repeated uint32 viewed_chapter_list = 15;
+}

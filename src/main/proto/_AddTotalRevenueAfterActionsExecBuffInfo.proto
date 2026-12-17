@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ThemeParkSimAction.proto";
+
+message _AddTotalRevenueAfterActionsExecBuffInfo {
+  repeated ThemeParkSimAction action_list = 8;
+  bool GPODNNIJAMG = 13;
+}

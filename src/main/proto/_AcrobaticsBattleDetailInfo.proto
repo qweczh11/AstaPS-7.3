@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "KKFGKIEBPFN.proto";
+
+message _AcrobaticsBattleDetailInfo {
+  message StageInfoEntry {
+    uint32 stage_id = 1;
+    bool is_open = 2;
+    uint32 NPPDBIOEJLI = 4;
+    uint32 best_cost_time = 7;
+    repeated KKFGKIEBPFN avatar_info_list = 8;
+  }
+  repeated _AcrobaticsBattleDetailInfo.StageInfoEntry stage_info_list = 1;
+}

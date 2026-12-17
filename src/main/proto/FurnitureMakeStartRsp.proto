@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FurnitureMakeSlot.proto";
+
+// CmdId: 2877
+message FurnitureMakeStartRsp {
+  FurnitureMakeSlot furniture_make_slot = 10;
+  int32 retcode = 11;
+}

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _StaminaFightDetailInfo {
+  message LevelInfoEntry {
+    uint32 level_id = 1;
+    bool is_open = 2;
+    uint32 BJDPDLCHLDF = 3;
+    uint32 HKJEEHBJHFD = 4;
+  }
+  repeated _StaminaFightDetailInfo.LevelInfoEntry level_info_list = 1;
+}

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message _UgcShortVideoRecord {
+  repeated string _replay_config_name_list = 1;
+  bool IMJBKCFFPJJ = 2;
+  bool MPBAHOLHCAH = 4;
+  uint32 _camera_config_id = 5;
+  Vector EJHFJDDDFEG = 7;
+  float EAMLPKGAOJD = 8;
+  Vector KNBDIHAOFJL = 10;
+  float JJECKPMIDMP = 11;
+}

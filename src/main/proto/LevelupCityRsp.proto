@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CityInfo.proto";
+
+// CmdId: 23460
+message LevelupCityRsp {
+  CityInfo city_info = 4;
+  int32 retcode = 9;
+  uint32 scene_id = 12;
+  uint32 area_id = 13;
+}

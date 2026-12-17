@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_AvatarExpeditionBasicInfo.proto";
+
+// CmdId: 21773
+message AvatarExpeditionStartReq {
+  repeated _AvatarExpeditionBasicInfo _basic_info_list = 8;
+}

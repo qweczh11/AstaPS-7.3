@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DungeonSettleExhibitionInfo.proto";
+import "ExhibitionDisplayInfo.proto";
+
+message _MusicPartySettleInfo {
+  repeated uint32 winner_uid_list = 7;
+  repeated DungeonSettleExhibitionInfo settle_info_list = 8;
+  uint32 EBJGKNMBDKC = 9;
+  repeated ExhibitionDisplayInfo score_list = 10;
+  uint32 score = 11;
+}

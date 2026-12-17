@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondCompType.proto";
+
+message _BeyondParamValueCompType {
+  BeyondCompType value = 1;
+}

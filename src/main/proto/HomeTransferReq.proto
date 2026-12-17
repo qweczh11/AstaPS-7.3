@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 3587
+message HomeTransferReq {
+  uint32 guid = 7;
+  bool _is_transfer_to_main_house_point = 8;
+  bool is_transfer_to_safe_point = 14;
+}

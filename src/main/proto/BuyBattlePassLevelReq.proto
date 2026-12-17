@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 29096
+message BuyBattlePassLevelReq {
+  uint32 buy_level = 1;
+}

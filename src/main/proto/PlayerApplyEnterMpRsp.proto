@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 9359
+message PlayerApplyEnterMpRsp {
+  int32 retcode = 1;
+  uint32 target_uid = 4;
+  uint32 param = 14;
+}

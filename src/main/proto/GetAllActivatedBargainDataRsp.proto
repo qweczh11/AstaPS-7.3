@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BargainSnapshot.proto";
+
+// CmdId: 4062
+message GetAllActivatedBargainDataRsp {
+  repeated BargainSnapshot snapshot_list = 1;
+  int32 retcode = 15;
+}

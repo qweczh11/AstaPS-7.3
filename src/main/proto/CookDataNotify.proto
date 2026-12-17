@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CookRecipeData.proto";
+
+// CmdId: 9967
+message CookDataNotify {
+  repeated CookRecipeData recipe_data_list = 4;
+  uint32 grade = 14;
+}

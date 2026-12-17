@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AbilityString.proto";
+import "PlayerDieType.proto";
+import "StrengthenPointData.proto";
+
+// CmdId: 7907
+message DungeonPlayerDieNotify {
+  map<uint32, StrengthenPointData> strengthen_point_data_map = 3;
+  uint32 revive_count = 4;
+  uint32 murderer_entity_id = 5;
+  uint32 DECFMCEALOD = 8;
+  uint32 GOMIKPHLOEA = 9;
+  uint32 wait_time = 10;
+  AbilityString _murderer_ability_name = 13;
+  uint32 dungeon_id = 14;
+  PlayerDieType die_type = 15;
+  oneof entity {
+    uint32 gadget_id = 6;
+    uint32 monster_id = 12;
+  }
+}

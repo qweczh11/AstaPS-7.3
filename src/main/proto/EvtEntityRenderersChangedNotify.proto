@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EntityRendererChangedInfo.proto";
+import "ForwardType.proto";
+
+// CmdId: 21832
+message EvtEntityRenderersChangedNotify {
+  uint32 entity_id = 4;
+  ForwardType forward_type = 6;
+  EntityRendererChangedInfo renderer_changed_info = 13;
+  bool is_server_cache = 15;
+}

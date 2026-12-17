@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CompoundQueueData.proto";
+
+// CmdId: 21953
+message PlayerCompoundMaterialRsp {
+  CompoundQueueData compound_que_data = 4;
+  int32 retcode = 12;
+}

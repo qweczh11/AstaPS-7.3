@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 9725
+message ForgeFormulaDataNotify {
+  uint32 forge_id = 1;
+  bool is_locked = 11;
+}

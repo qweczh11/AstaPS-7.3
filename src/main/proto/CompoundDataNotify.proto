@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CompoundQueueData.proto";
+
+// CmdId: 4083
+message CompoundDataNotify {
+  repeated uint32 unlock_compound_list = 3;
+  repeated CompoundQueueData compound_que_data_list = 9;
+}

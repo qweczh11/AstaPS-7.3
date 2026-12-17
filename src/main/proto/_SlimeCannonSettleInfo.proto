@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _SlimeCannonSettleInfo {
+  uint32 BEMFODBMIDE = 2;
+  uint32 life_num = 3;
+  uint32 KBEGNCFPEKD = 4;
+  uint32 APFOBIKLNME = 10;
+  uint32 level_id = 14;
+  uint32 kill_num = 15;
+}

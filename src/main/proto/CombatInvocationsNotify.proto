@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CombatInvokeEntry.proto";
+
+// CmdId: 4369
+message CombatInvocationsNotify {
+  uint32 client_sequence_id = 10;
+  repeated CombatInvokeEntry invoke_list = 11;
+}

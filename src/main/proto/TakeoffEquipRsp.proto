@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 1189
+message TakeoffEquipRsp {
+  uint32 slot = 1;
+  int32 retcode = 3;
+  uint64 avatar_guid = 5;
+}

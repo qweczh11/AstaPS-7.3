@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _LoliBattleDungeonSettleInfo {
+  bool is_new_record = 8;
+  uint32 difficulty_id = 10;
+  uint32 score = 13;
+  uint32 level_id = 15;
+}

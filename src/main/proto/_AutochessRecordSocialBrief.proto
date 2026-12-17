@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "PCOMDONCOAN.proto";
+import "Uint32Pair.proto";
+
+message _AutochessRecordSocialBrief {
+  uint32 hp = 1;
+  uint32 FHBPEEFOPHB = 2;
+  bool LEOPNCGBMMI = 3;
+  PCOMDONCOAN FNJLCDBAHDG = 4;
+  repeated uint32 _artifact_id_list = 5;
+  uint32 coin = 7;
+  uint32 AKDDCENHEGK = 8;
+  uint32 max_hp = 9;
+  repeated uint32 PDBDNHEGJJK = 10;
+  Uint32Pair progress = 11;
+  uint32 PMOIFNHPMPF = 12;
+  uint32 LGNEIOBIJLH = 13;
+  uint32 timestamp = 15;
+}

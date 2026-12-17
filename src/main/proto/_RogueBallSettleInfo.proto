@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_RogueBallSnapshot.proto";
+
+message _RogueBallSettleInfo {
+  uint32 level_id = 5;
+  bool is_new_record = 9;
+  _RogueBallSnapshot snapshot = 10;
+}

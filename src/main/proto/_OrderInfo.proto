@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "NIOAGEJFLBE.proto";
+
+message _OrderInfo {
+  repeated uint32 npc_id_list = 1;
+  uint32 FDGCEIHCLAE = 2;
+  uint32 id = 5;
+  bool ECBKNGGJMEP = 8;
+  NIOAGEJFLBE AMNPJBHDNOL = 12;
+}

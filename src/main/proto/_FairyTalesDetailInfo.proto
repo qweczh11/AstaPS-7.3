@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DFLBFKLKCHL.proto";
+import "KGFGOLGMBKE.proto";
+import "NIGAPKMMMKG.proto";
+import "OHLANFDJKCK.proto";
+
+message _FairyTalesDetailInfo {
+  repeated DFLBFKLKCHL KFOAECOGOEH = 1;
+  repeated OHLANFDJKCK IDBEOIHAEGE = 2;
+  KGFGOLGMBKE PFPGJCHPFHA = 3;
+  repeated NIGAPKMMMKG ICLGFCHIOMK = 4;
+  repeated uint32 LGAKMFFLJNK = 5;
+  bool CHAPDDENFCD = 6;
+}

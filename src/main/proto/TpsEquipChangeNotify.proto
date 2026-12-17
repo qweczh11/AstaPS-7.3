@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "SceneWeaponInfo.proto";
+
+// CmdId: 3267
+message TpsEquipChangeNotify {
+  uint64 avatar_guid = 5;
+  repeated SceneWeaponInfo weapon_list = 14;
+}

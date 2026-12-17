@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Item.proto";
+import "_ChestExtraItem.proto";
+
+// CmdId: 24560
+message GadgetAutoPickDropInfoNotify {
+  repeated Item item_list = 2;
+  repeated _ChestExtraItem _chest_extra_item_list = 13;
+}

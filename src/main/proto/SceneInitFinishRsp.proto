@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 26449
+message SceneInitFinishRsp {
+  uint32 enter_scene_token = 5;
+  int32 retcode = 15;
+}

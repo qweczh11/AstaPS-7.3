@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EquipParam.proto";
+import "ItemHint.proto";
+
+// CmdId: 9873
+message GetMailItemRsp {
+  repeated EquipParam item_list = 2;
+  repeated uint32 mail_id_list = 4;
+  repeated ItemHint _beyond_item_hint = 12;
+  int32 retcode = 13;
+}

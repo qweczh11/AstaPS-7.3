@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeBasicInfo.proto";
+
+// CmdId: 22454
+message HomeBasicInfoNotify {
+  HomeBasicInfo basic_info = 7;
+}

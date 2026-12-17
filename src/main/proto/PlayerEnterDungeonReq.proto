@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DungeonEnterPosInfo.proto";
+
+// CmdId: 26399
+message PlayerEnterDungeonReq {
+  uint32 NDGPMCHLDMI = 1;
+  uint32 dungeon_id = 2;
+  bool _is_continue = 4;
+  uint32 DMIFJJPGCAN = 7;
+  uint32 point_id = 10;
+  DungeonEnterPosInfo enter_pos_info = 11;
+}

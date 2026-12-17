@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 23198
+message DoGachaReq {
+  uint32 gacha_times = 4;
+  uint32 gacha_type = 5;
+  string gacha_tag = 6;
+  uint32 gacha_random = 8;
+  uint32 gacha_schedule_id = 9;
+}

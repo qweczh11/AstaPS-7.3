@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 4170
+message IceCreatureLikeRsp {
+  int32 retcode = 2;
+  uint32 like_num = 6;
+  fixed64 guid = 8;
+}

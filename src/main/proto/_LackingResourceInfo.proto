@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _LackingResourceInfo {
+  repeated uint32 lacked_npc_list = 1;
+  map<uint32, uint32> lacked_npc_map = 2;
+  repeated uint32 lacked_place_list = 3;
+  map<uint32, uint32> lacked_place_map = 4;
+  repeated uint32 PNLBJPFDPFK = 5;
+  map<uint32, uint32> MAHLEBMNMAO = 6;
+  repeated uint32 EBCNNGDGINF = 7;
+  repeated uint32 NBCDIENMFEF = 8;
+  repeated uint32 _focused_parent_quest_id_list = 9;
+  uint32 GEBAFGKCDMI = 10;
+  map<uint32, uint32> PNKOLBJCJMA = 11;
+}

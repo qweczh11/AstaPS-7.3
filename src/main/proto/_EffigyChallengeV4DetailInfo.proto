@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_EffigyChallengeV4DetailInfoOuterClass";
+
+import "KADHIOICMNO.proto";
+
+message _EffigyChallengeV4DetailInfo {
+  repeated KADHIOICMNO ACAKNAPJAMO = 1;
+}

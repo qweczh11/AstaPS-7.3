@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CodexType.proto";
+
+// CmdId: 28769
+message CodexDataUpdateNotify {
+  uint32 weapon_max_promote_level = 4;
+  uint32 id = 5;
+  CodexType type = 6;
+  bool IJPBCILBKAA = 9;
+}

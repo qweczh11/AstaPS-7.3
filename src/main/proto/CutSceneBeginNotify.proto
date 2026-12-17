@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CutSceneExtraParam.proto";
+
+// CmdId: 2297
+message CutSceneBeginNotify {
+  repeated CutSceneExtraParam extra_param_list = 1;
+  uint32 cutscene_id = 3;
+  bool is_wait_others = 13;
+}

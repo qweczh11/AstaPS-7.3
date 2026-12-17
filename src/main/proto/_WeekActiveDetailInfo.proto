@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _WeekActiveDetailInfo {
+  repeated uint32 JCIBMMLFHJD = 3;
+  uint32 GDMODFEMFOM = 5;
+  uint32 avatar_id = 6;
+  uint32 progress = 8;
+  repeated uint32 PNAGEFHKLDD = 10;
+  bool _is_week_active_viewed = 12;
+  repeated uint32 BFGJNKNCGPB = 14;
+}

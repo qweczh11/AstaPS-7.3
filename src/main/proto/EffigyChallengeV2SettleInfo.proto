@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "EffigyChallengeV2SettleInfoOuterClass";
+
+message EffigyChallengeV2SettleInfo {
+  bool KLDMBBEONNG = 1;
+  bool FOJIBILLBJC = 2;
+  uint32 AFAFNEJFEPI = 3;
+  uint32 challenge_mode_difficulty = 4;
+  uint32 OCEBNCLMENF = 5;
+  uint32 MPKGINIGBNP = 6;
+}

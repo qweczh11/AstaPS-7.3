@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LPJMEOOIPKC.proto";
+import "Uint32Pair.proto";
+import "_AutochessRecordSocialBrief.proto";
+
+message _AutochessLevelInfo {
+  Uint32Pair NAAOEPBOEBI = 2;
+  repeated _AutochessRecordSocialBrief record_list = 3;
+  uint32 NHACJJOFMJM = 4;
+  _AutochessRecordSocialBrief best_record = 8;
+  LPJMEOOIPKC CGILGBIDDCO = 10;
+}

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message StrengthenPointData {
+  uint32 POIPJAAOACE = 6;
+  uint32 GANGHLOEFEP = 12;
+}

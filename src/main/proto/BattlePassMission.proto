@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BattlePassMission {
+  enum MissionStatus {
+    MissionStatus_MISSION_INVALID = 0;
+    MissionStatus_MISSION_UNFINISHED = 1;
+    MissionStatus_MISSION_FINISHED = 2;
+    MissionStatus_MISSION_POINT_TAKEN = 3;
+  }
+  BattlePassMission.MissionStatus mission_status = 1;
+  uint32 cur_progress = 6;
+  uint32 mission_type = 8;
+  uint32 mission_id = 11;
+  uint32 total_progress = 12;
+  uint32 reward_battle_pass_point = 14;
+}

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GFJPPHICJFC.proto";
+
+message _FairyTalesCombatSettleInfo {
+  uint32 level_id = 1;
+  bool is_new_record = 2;
+  uint32 difficulty = 3;
+  uint32 total_score = 4;
+  GFJPPHICJFC MKAJMHCDKOA = 5;
+}

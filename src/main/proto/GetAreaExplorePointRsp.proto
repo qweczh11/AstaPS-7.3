@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 4480
+message GetAreaExplorePointRsp {
+  int32 retcode = 12;
+  repeated uint32 explore_point_list = 13;
+  repeated uint32 area_id_list = 15;
+}

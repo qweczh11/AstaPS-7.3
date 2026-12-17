@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DJLOIAKOMMK.proto";
+import "INABBGJNNJG.proto";
+import "LGBHPPFJDLI.proto";
+
+message _FilmfestDetailInfo {
+  repeated INABBGJNNJG PMCABPLJKPI = 1;
+  repeated LGBHPPFJDLI GBMDMEALOKN = 2;
+  bool IKIGFBCLKDO = 3;
+  repeated DJLOIAKOMMK JPILEKLECHP = 4;
+}

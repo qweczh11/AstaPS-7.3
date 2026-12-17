@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "KKHHINENDAG.proto";
+
+message _MultiCharacterDungeonSettleInfo {
+  uint32 stage_id = 1;
+  uint32 difficulty = 2;
+  uint32 level_id = 3;
+  repeated KKHHINENDAG team_info_list = 4;
+  repeated uint32 FNCFDJHKJOA = 5;
+  bool is_new_record = 6;
+}

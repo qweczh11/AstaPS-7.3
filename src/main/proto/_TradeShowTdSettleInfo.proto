@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _TradeShowTdSettleInfo {
+  uint32 level_id = 10;
+  uint32 KNGMJNNFOOE = 12;
+  bool is_new_record = 15;
+}

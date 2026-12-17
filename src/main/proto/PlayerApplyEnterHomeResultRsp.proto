@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 3648
+message PlayerApplyEnterHomeResultRsp {
+  bool is_agreed = 1;
+  uint32 apply_uid = 2;
+  int32 retcode = 6;
+  uint32 param = 12;
+}

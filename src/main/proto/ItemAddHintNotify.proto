@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ItemHint.proto";
+import "Vector.proto";
+
+// CmdId: 23165
+message ItemAddHintNotify {
+  repeated ItemHint item_list = 2;
+  bool LMLHIADHHBH = 3;
+  bool GIEHFMLFODA = 6;
+  uint32 reason = 7;
+  bool DLMMNPBBHMI = 9;
+  repeated ItemHint overflow_transformed_item_list = 11;
+  bool HOLMAMNNLKH = 12;
+  uint32 quest_id = 14;
+  Vector position = 15;
+}

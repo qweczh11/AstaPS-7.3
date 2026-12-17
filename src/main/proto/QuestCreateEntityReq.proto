@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CreateEntityInfo.proto";
+
+// CmdId: 22780
+message QuestCreateEntityReq {
+  bool is_rewind = 3;
+  uint32 quest_id = 6;
+  CreateEntityInfo entity = 8;
+  uint32 parent_quest_id = 10;
+}

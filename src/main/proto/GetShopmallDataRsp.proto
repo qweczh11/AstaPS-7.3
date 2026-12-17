@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6893
+message GetShopmallDataRsp {
+  uint32 param = 1;
+  int32 retcode = 4;
+  uint32 LJANDMBKAOI = 6;
+  repeated uint32 shop_type_list = 8;
+  uint32 rerun_discount_num = 14;
+}

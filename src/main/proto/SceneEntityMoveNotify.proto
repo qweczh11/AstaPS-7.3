@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MotionInfo.proto";
+import "_InterpolateMoveInfo.proto";
+
+// CmdId: 25664
+message SceneEntityMoveNotify {
+  uint32 reliable_seq = 7;
+  uint32 scene_time = 8;
+  uint32 entity_id = 12;
+  MotionInfo motion_info = 14;
+  _InterpolateMoveInfo _interpolate_move_info = 15;
+}

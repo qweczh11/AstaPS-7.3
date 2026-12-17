@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BADJNGLLBDD.proto";
+import "KHPNOANOGGB.proto";
+
+message _RainbowPrinceDetailInfo {
+  repeated BADJNGLLBDD ILDCIPFLGHF = 1;
+  repeated KHPNOANOGGB PMCABPLJKPI = 2;
+}

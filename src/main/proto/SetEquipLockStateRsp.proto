@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 25208
+message SetEquipLockStateRsp {
+  bool is_locked = 2;
+  uint64 target_equip_guid = 12;
+  int32 retcode = 15;
+}

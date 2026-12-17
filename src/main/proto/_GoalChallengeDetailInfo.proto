@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DGOFDDBBBPG.proto";
+
+message _GoalChallengeDetailInfo {
+  message StageInfoEntry {
+    uint32 stage_id = 1;
+    bool is_open = 2;
+    uint32 best_score = 3;
+    bool is_finish = 4;
+    repeated DGOFDDBBBPG MBBKDJAENBC = 5;
+  }
+  repeated _GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;
+  uint32 CNNBJNHPJEI = 2;
+}

@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "APEFGENELLN.proto";
+import "CBENNCKOLBN.proto";
+import "CKKHHHFNPPK.proto";
+import "GBMDEDJFOPA.proto";
+import "GCOMLMDEAKC.proto";
+import "HIPHGMNJFNH.proto";
+import "IEDBLLEMGJE.proto";
+import "NAHILBBMLIF.proto";
+import "Vector.proto";
+import "_CurrentPhase.proto";
+
+message _PlayerBase {
+  uint32 uid = 1;
+  CBENNCKOLBN LKGDMLDJKEG = 2;
+  repeated uint32 JBABELOBHFM = 3;
+  APEFGENELLN IBFOAABFFPA = 4;
+  GBMDEDJFOPA HGCNIJEHLPG = 5;
+  GCOMLMDEAKC JMKFLKHDFCM = 6;
+  IEDBLLEMGJE ODOBCGIOBAJ = 7;
+  float APPDJMAINKE = 8;
+  Vector AOCBMPFBFBJ = 9;
+  repeated CKKHHHFNPPK IKBJFCNPFNG = 10;
+  _CurrentPhase MOIIBAEFJHC = 11;
+  bool JGKMIIADIIB = 12;
+  NAHILBBMLIF NBBAOPBJIMN = 13;
+  HIPHGMNJFNH DOOGDPKKLGI = 14;
+}

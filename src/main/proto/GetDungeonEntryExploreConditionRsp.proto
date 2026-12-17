@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DungeonEntryCond.proto";
+
+// CmdId: 2969
+message GetDungeonEntryExploreConditionRsp {
+  int32 retcode = 1;
+  DungeonEntryCond dungeon_entry_cond = 4;
+}

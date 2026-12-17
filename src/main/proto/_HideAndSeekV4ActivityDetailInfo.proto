@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_HideAndSeekV4ActivityDetailInfoOuterClass";
+
+import "PMMDJFKONPG.proto";
+
+message _HideAndSeekV4ActivityDetailInfo {
+  repeated PMMDJFKONPG MJCKMNEPBMA = 6;
+  bool CGDPDGIIDEI = 9;
+  repeated uint32 NIDJJNMJMPC = 11;
+  repeated uint32 LNDBKNFHGPJ = 14;
+  repeated PMMDJFKONPG AEEDDHKNJEA = 15;
+}

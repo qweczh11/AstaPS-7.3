@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message VehicleLocationInfo {
+  float cur_hp = 2;
+  uint32 gadget_id = 4;
+  Vector rot = 6;
+  float max_hp = 7;
+  repeated uint32 uid_list = 8;
+  Vector pos = 10;
+  uint32 entity_id = 11;
+  uint32 owner_uid = 15;
+}

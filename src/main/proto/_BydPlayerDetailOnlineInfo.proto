@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondPlayerOnlineActivity.proto";
+import "DLAAKKHGNKO.proto";
+import "NDGCAINPKCG.proto";
+
+message _BydPlayerDetailOnlineInfo {
+  BeyondPlayerOnlineActivity online_activity = 1;
+  bool is_in_team = 2;
+  DLAAKKHGNKO EMABJCIPHCC = 3;
+  uint64 KBIOGHKLCLK = 4;
+  bool MLFGDBMBLEH = 5;
+  NDGCAINPKCG MCGOGHAECKF = 6;
+  uint64 CAEHLBKPBKL = 7;
+  uint64 INEBJAEMFBC = 8;
+}

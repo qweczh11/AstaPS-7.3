@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "TowerTeam.proto";
+
+// CmdId: 194
+message TowerTeamSelectReq {
+  uint32 floor_id = 2;
+  repeated TowerTeam tower_team_list = 3;
+}

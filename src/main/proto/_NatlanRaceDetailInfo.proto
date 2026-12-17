@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _NatlanRaceDetailInfo {
+  message LevelInfoEntry {
+    bool is_finish = 1;
+    bool is_open = 6;
+    uint32 level_id = 14;
+  }
+  repeated _NatlanRaceDetailInfo.LevelInfoEntry level_info_list = 1;
+  bool is_special_reward_taken = 10;
+}

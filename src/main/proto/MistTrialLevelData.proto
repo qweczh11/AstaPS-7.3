@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MistTrialBestAvatar.proto";
+
+message MistTrialLevelData {
+  uint32 first_pass_time = 1;
+  uint32 open_time = 2;
+  MistTrialBestAvatar best_hit_avatar = 5;
+  repeated MistTrialBestAvatar best_avatar_list = 6;
+  bool is_open = 13;
+  uint32 level_id = 15;
+}

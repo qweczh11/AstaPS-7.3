@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message SeaLampActivityDetailInfo {
+  uint32 MLICDCLNPFD = 1;
+  uint32 progress = 2;
+  uint32 days = 3;
+  uint32 DKFEEMAGCJA = 4;
+  repeated uint32 DAGFBKENODE = 5;
+  repeated uint32 EPJDKFLHMMH = 6;
+  uint32 CCMBEOFIILB = 7;
+}

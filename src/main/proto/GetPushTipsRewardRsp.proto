@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 8566
+message GetPushTipsRewardRsp {
+  int32 retcode = 6;
+  repeated uint32 push_tips_id_list = 11;
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FBALKELDJBA.proto";
+import "ODKHKLMKIPO.proto";
+import "Vector.proto";
+
+message _GadgetBase {
+  uint32 HHBJNAMEBEG = 1;
+  repeated FBALKELDJBA EOKNGHGBPHK = 2;
+  Vector NCMDLLPBLEJ = 3;
+  ODKHKLMKIPO JPAJCOPOOGJ = 4;
+}

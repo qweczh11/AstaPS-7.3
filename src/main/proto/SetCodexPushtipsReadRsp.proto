@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24544
+message SetCodexPushtipsReadRsp {
+  int32 retcode = 6;
+  uint32 codex_id = 10;
+  uint32 type_id = 12;
+}

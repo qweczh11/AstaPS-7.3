@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 25589
+message AvatarFetterLevelRewardReq {
+  uint32 fetter_level = 3;
+  uint64 avatar_guid = 13;
+}

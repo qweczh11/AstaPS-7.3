@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 28358
+message HomeModuleSeenReq {
+  repeated uint32 seen_module_id_list = 14;
+}

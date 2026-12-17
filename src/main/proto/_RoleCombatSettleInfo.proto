@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "RoleCombatAvatarSelectionBlockReason.proto";
+import "RoleCombatRecord.proto";
+import "RoleCombatTargetInfo.proto";
+
+message _RoleCombatSettleInfo {
+  repeated uint32 finished_target_id_list = 1;
+  bool MFBOHOAIDOA = 2;
+  RoleCombatRecord combat_record = 3;
+  repeated RoleCombatTargetInfo target_list = 5;
+  repeated uint64 avatar_guid_list = 6;
+  uint32 difficulty_id = 8;
+  uint32 coin_num = 9;
+  uint32 final_settle_close_time = 10;
+  repeated uint64 CAELDJFACJE = 12;
+  RoleCombatAvatarSelectionBlockReason avatar_selection_block_reason = 13;
+  uint32 use_time = 14;
+  bool KPGLNODOPHP = 15;
+}

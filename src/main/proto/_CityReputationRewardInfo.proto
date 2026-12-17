@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_CityReputationRewardType.proto";
+
+message _CityReputationRewardInfo {
+  repeated uint32 EHJFGNGHIKB = 4;
+  _CityReputationRewardType type = 10;
+  repeated uint32 FPOEMNAPIOK = 14;
+}

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message GCGPlayCardCostInfo {
+  message TokenEntry {
+    uint32 key = 1;
+    uint32 value = 6;
+  }
+  repeated GCGPlayCardCostInfo.TokenEntry token_list = 3;
+  uint32 card_id = 11;
+}

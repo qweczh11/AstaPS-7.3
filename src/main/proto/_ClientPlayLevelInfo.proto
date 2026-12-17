@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ClientPlayDetailInfo.proto";
+
+message _ClientPlayLevelInfo {
+  uint32 IHIGCCBKLIK = 3;
+  bool is_open = 4;
+  uint32 ODKPGNDAKDD = 6;
+  _ClientPlayDetailInfo detail_info = 8;
+  uint32 level_id = 10;
+  uint32 best_record = 13;
+}

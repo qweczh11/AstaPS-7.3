@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AbilityString.proto";
+import "BJPDGOMLPGK.proto";
+import "ForwardType.proto";
+import "Vector.proto";
+import "_LifeByOwnerType.proto";
+
+// CmdId: 20129
+message EvtCreateGadgetNotify {
+  uint64 guid = 1;
+  uint32 owner_entity_id = 2;
+  uint32 MBHHAMJFGBH = 3;
+  uint32 camp_id = 4;
+  ForwardType forward_type = 5;
+  uint32 camp_type = 6;
+  uint32 prop_owner_entity_id = 7;
+  bool ODAFPJGONBO = 8;
+  Vector init_pos = 9;
+  uint32 room_id = 10;
+  uint32 entity_id = 11;
+  uint32 config_id = 12;
+  uint32 target_entity_id = 13;
+  bool AFEMKCDLBNL = 14;
+  Vector init_euler_angles = 15;
+  int32 local_id = 217;
+  uint32 JLOHONCHFPK = 473;
+  _LifeByOwnerType _life_by_owner_type = 511;
+  AbilityString ability_name = 639;
+  uint32 init_pose_id = 747;
+  repeated uint32 target_entity_id_list = 1438;
+  bool is_peer_id_from_player = 1721;
+  uint32 born_slot_index = 1722;
+  BJPDGOMLPGK KEOPOJGMBGI = 1747;
+  bool BNKGPGNLFGC = 1765;
+  uint32 FMMIFHBNPCF = 1815;
+  repeated uint32 target_lock_point_index_list = 1911;
+}

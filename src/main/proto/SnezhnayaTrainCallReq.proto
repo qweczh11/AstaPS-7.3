@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "VineManRunPlatformInfo.proto";
+
+// CmdId: 9454
+message SnezhnayaTrainCallReq {
+  VineManRunPlatformInfo vine_man_run_platform = 5;
+}

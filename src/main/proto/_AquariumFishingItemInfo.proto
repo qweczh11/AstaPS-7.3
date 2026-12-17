@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _AquariumFishingItemInfo {
+  uint32 count = 6;
+  uint32 LALMAPCMMPE = 7;
+  uint32 item_id = 8;
+  bool _is_first_capture = 15;
+}

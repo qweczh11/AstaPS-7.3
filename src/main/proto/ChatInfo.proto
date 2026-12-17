@@ -1,0 +1,111 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message ChatInfo {
+  message SystemHint {
+    repeated uint32 uid_list = 10;
+    uint32 type = 12;
+  }
+  message _BeyondCollectionNewCaptain {
+    uint32 NBJFOOJNMGH = 4;
+    uint32 HFPOPKMBJFP = 10;
+    string CNIPIEOIAPJ = 12;
+  }
+  message _BeyondCostumeShareCode {
+    bytes share_code_data = 8;
+  }
+  message _BeyondGachaGift {
+    string transaction = 7;
+  }
+  message _BeyondLevelShare {
+    uint64 dungeon_guid = 2;
+    string description = 4;
+  }
+  message _BeyondRoomInvitation {
+    uint64 IFHHHKFIBIK = 1;
+    uint32 MJPOGCHLMGA = 2;
+    uint64 LGOFMKEPANA = 8;
+    uint32 BCEHDMGBBNA = 14;
+    uint32 music_basic_id = 15;
+  }
+  message _BeyondRoomRecruitment {
+    string description = 3;
+    uint32 music_basic_id = 5;
+    uint32 recruitment_time = 7;
+    uint64 dungeon_guid = 8;
+    uint64 OOPDKCGMKCA = 9;
+    uint64 HGLHDEAGHGB = 10;
+    uint32 HIAKCJOIAIO = 13;
+    uint32 GFPJGFADJNN = 15;
+  }
+  message _BeyondTeamApplication {
+    uint32 GPGIEJMMEIB = 1;
+    uint64 BCJHJFLDLDL = 2;
+    uint32 target_uid = 4;
+    uint32 OGKCMAIKPIA = 12;
+  }
+  message _BeyondTeamInvitation {
+    uint32 MIJAPEPELLG = 1;
+    uint32 MJPOGCHLMGA = 5;
+    uint32 BCEHDMGBBNA = 8;
+    uint64 LGOFMKEPANA = 9;
+    uint32 music_basic_id = 13;
+  }
+  message _BeyondTeamRecruitment {
+    uint32 recruitment_time = 1;
+    string description = 2;
+    uint32 ONHHCCFLMMI = 3;
+    uint32 MIJAPEPELLG = 4;
+    uint64 dungeon_guid = 7;
+    uint32 CIJMHIKBPOD = 9;
+    uint32 HFEOPMBNFCC = 11;
+    uint32 OOPDKCGMKCA = 12;
+  }
+  message _HallInvitation {
+    repeated uint32 ENPMACAGCAJ = 1;
+    uint64 DALJCGHNCCC = 3;
+    uint32 music_basic_id = 4;
+    uint64 LGOFMKEPANA = 6;
+    uint32 MJPOGCHLMGA = 7;
+    uint32 JFGBLHMDPPI = 8;
+    uint32 BCEHDMGBBNA = 14;
+  }
+  message _HallRecruitingInvitation {
+    uint64 LFBDGLGBCDL = 4;
+    uint32 recruitment_time = 6;
+    repeated uint32 MAJMHCMFJLO = 8;
+    uint32 KJOFGGHELPM = 11;
+    uint32 HOKNGPGNBGN = 12;
+    uint64 OOPDKCGMKCA = 14;
+  }
+  string _xuid = 1;
+  uint64 HHAKOBNBCGJ = 2;
+  uint32 to_uid = 6;
+  bool is_read = 8;
+  uint32 ELPEJFKLELA = 10;
+  uint32 uid = 11;
+  uint32 platform_type = 12;
+  uint32 sequence = 14;
+  uint32 time = 15;
+  oneof mention {
+    uint32 mentioned_uid = 5;
+    bool is_mention_all = 7;
+  }
+  oneof content {
+    ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;
+    ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;
+    ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;
+    ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;
+    ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;
+    ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;
+    uint32 icon = 1490;
+    ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;
+    ChatInfo.SystemHint system_hint = 1629;
+    ChatInfo._HallInvitation hall_invitation = 1676;
+    ChatInfo._BeyondLevelShare beyond_level_share = 1783;
+    string text = 1822;
+    ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;
+    ChatInfo._BeyondTeamApplication beyond_team_application = 2024;
+  }
+}

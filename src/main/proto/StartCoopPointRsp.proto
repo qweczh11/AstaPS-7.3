@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MainCoop.proto";
+
+// CmdId: 4057
+message StartCoopPointRsp {
+  bool is_start = 1;
+  MainCoop start_main_coop = 8;
+  uint32 coop_point = 14;
+  int32 retcode = 15;
+}

@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CEIFOLCMDMN.proto";
+import "EMNBAJIHBIB.proto";
+import "PIFFGPNFBIE.proto";
+
+message _GCGAutoBattleCardDetailInfo {
+  PIFFGPNFBIE BDLAEMLJEDB = 3;
+  repeated uint32 OBBIJHNJABC = 7;
+  EMNBAJIHBIB JKAHDDCIEDM = 8;
+  bool CGDPDGIIDEI = 12;
+  CEIFOLCMDMN MCLJJGHIPJE = 13;
+}

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BGJOMCHFGHD.proto";
+import "CJMKAFEANOL.proto";
+import "OPMHAGDIFHG.proto";
+
+message _PoetryFestivalDetailInfo {
+  BGJOMCHFGHD LOEOKDONAOB = 1;
+  OPMHAGDIFHG NPKJCONCCKO = 2;
+  CJMKAFEANOL EPKNLDCPEOG = 3;
+}

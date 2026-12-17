@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CooperateChallengeSettleReason.proto";
+import "DOEGIPLIEPL.proto";
+import "ExhibitionDisplayInfo.proto";
+import "ProfilePicture.proto";
+
+message _CooperateChallengeSettleInfo {
+  message SettleEntry {
+    repeated uint32 AAAIONIAOCC = 3;
+    string online_id = 4;
+    ProfilePicture profile_picture = 5;
+    string nickname = 7;
+    repeated ExhibitionDisplayInfo card_list = 8;
+    uint32 score = 10;
+    uint32 add_score = 13;
+    uint32 uid = 14;
+    string _xbox_gamertag = 15;
+  }
+  CooperateChallengeSettleReason MKMENHHJPFC = 1;
+  uint32 CKCOEJACHDI = 2;
+  repeated _CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;
+  uint32 difficulty_id = 8;
+  repeated uint32 LBICJELKNKD = 9;
+  repeated DOEGIPLIEPL HHPHJMGKBFN = 11;
+}

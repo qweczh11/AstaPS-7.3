@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _NatlanDrillBattleSettleInfo {
+  uint32 cost_time = 2;
+  repeated uint32 MLCALFHKIAB = 3;
+  bool is_new_record = 7;
+  uint32 HGPADKAKFEF = 9;
+  uint32 level_id = 13;
+  uint32 difficulty = 14;
+}

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DHNGFDLCCIC.proto";
+import "FKJADAECEOE.proto";
+
+message _ThemeParkSimDetailInfo {
+  DHNGFDLCCIC FIKEMMCHEKB = 6;
+  repeated uint32 BDCMPOPMEDE = 7;
+  repeated uint32 MHJHGEMPBDK = 8;
+  FKJADAECEOE BGMHFJNKLMF = 10;
+}

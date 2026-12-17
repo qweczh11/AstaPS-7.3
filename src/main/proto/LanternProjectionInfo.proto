@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ClientInputType.proto";
+import "LanternProjectionLevelInfo.proto";
+
+message LanternProjectionInfo {
+  repeated uint32 open_stage_list = 1;
+  repeated LanternProjectionLevelInfo level_list = 2;
+  repeated ClientInputType JEAHLKDBNNJ = 3;
+  repeated ClientInputType BDBEGBMLCMA = 4;
+}

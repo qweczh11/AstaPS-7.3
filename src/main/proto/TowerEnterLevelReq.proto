@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 22940
+message TowerEnterLevelReq {
+  bool _is_restart_floor = 1;
+  uint32 enter_point_id = 14;
+}

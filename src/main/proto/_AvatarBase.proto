@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondServerAttachPointConfig.proto";
+
+message _AvatarBase {
+  uint32 CELLIDAEJJM = 1;
+  bool MGOKKFFJLJA = 2;
+  BeyondEnumType FEBFPGPOHLL = 3;
+  repeated BeyondServerAttachPointConfig BOMICELEBFN = 4;
+}

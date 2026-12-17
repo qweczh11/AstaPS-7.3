@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ItemParam.proto";
+
+// CmdId: 3698
+message _AvatarEscoffierSkillCookRsp {
+  int32 retcode = 2;
+  repeated ItemParam item_list = 4;
+  uint32 _finished_weekly_cook_num = 6;
+  uint32 _last_refresh_time = 13;
+}

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "InterOpType.proto";
+import "InteractType.proto";
+
+// CmdId: 27940
+message GadgetInteractRsp {
+  InteractType interact_type = 2;
+  InterOpType op_type = 3;
+  uint32 CLDFPBMLEJC = 5;
+  uint32 gadget_id = 7;
+  int32 retcode = 14;
+  uint32 gadget_entity_id = 15;
+}

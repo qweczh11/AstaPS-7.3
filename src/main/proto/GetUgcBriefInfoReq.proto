@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "UgcType.proto";
+
+// CmdId: 25620
+message GetUgcBriefInfoReq {
+  uint64 ugc_guid = 6;
+  UgcType ugc_type = 15;
+}

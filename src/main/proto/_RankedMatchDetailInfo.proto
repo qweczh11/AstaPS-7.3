@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _RankedMatchDetailInfo {
+  uint32 OMEBBGKAKNP = 2;
+  uint32 FAJEJGLCDDB = 9;
+  uint32 OPEDHMAOMME = 14;
+}

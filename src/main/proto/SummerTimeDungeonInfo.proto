@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message SummerTimeDungeonInfo {
+  uint32 dungeon_id = 1;
+  uint32 JAJHPHLHGIB = 2;
+  uint32 LCGPIDBMBLJ = 3;
+  uint32 PAABILCNIIO = 4;
+  uint32 JJHHJBENIPK = 5;
+}

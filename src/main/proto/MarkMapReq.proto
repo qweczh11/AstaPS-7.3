@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MapMarkPoint.proto";
+
+// CmdId: 28887
+message MarkMapReq {
+  enum Operation {
+    Operation_ADD = 0;
+    Operation_MOD = 1;
+    Operation_DEL = 2;
+    Operation_GET = 3;
+  }
+  MarkMapReq.Operation op = 1;
+  MapMarkPoint mark = 6;
+  MapMarkPoint old = 10;
+}

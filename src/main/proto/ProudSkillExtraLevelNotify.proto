@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 4184
+message ProudSkillExtraLevelNotify {
+  uint32 extra_level = 3;
+  uint32 talent_type = 6;
+  uint64 avatar_guid = 8;
+  uint32 talent_index = 9;
+}

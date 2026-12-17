@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _CollectUnderwaterDetailInfo {
+  message LevelInfoEntry {
+    uint32 level_id = 1;
+    bool is_level_open = 2;
+    bool is_finished = 3;
+    uint32 best_cost_time = 4;
+  }
+  repeated _CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;
+}

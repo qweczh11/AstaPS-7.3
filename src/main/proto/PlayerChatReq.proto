@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ChatInfo.proto";
+
+// CmdId: 8107
+message PlayerChatReq {
+  ChatInfo chat_info = 7;
+  uint32 channel_id = 11;
+}

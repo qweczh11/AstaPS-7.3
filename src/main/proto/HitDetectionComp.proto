@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LKEMDDCCBMJ.proto";
+
+message HitDetectionComp {
+  repeated LKEMDDCCBMJ NLIJKNLFPOL = 1;
+}

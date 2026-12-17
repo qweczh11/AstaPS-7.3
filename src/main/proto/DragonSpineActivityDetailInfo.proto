@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DragonSpineChapterInfo.proto";
+
+message DragonSpineActivityDetailInfo {
+  repeated DragonSpineChapterInfo chapter_info_list = 1;
+  uint32 GKPCNBPOBFK = 2;
+  uint32 FPLKBNAFPNP = 3;
+  uint32 JJOKMOLBIBJ = 4;
+  uint32 PHBAILPKCFK = 5;
+  bool is_content_closed = 6;
+  uint32 OBLLGHLJLHH = 7;
+}

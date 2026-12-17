@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 20106
+message EnterTrialAvatarActivityDungeonReq {
+  uint32 _enter_training_step = 5;
+  uint32 activity_id = 6;
+  uint32 trial_avatar_index_id = 9;
+  uint32 enter_point_id = 11;
+}

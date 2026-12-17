@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message InfernceWordInfo {
+  bool DFFKOPOLLFG = 4;
+  uint32 unlock_by_word_id = 6;
+  uint32 word_id = 7;
+  bool JLIHLGGIAFG = 11;
+  bool GFHJCKDIBEG = 12;
+  uint32 associate_word_id = 15;
+}

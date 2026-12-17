@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message HomeAnimalData {
+  Vector spawn_rot = 1;
+  uint32 furniture_id = 9;
+  Vector spawn_pos = 11;
+}

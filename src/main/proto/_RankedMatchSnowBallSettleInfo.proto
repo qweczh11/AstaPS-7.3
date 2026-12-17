@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GalleryStopReason.proto";
+
+message _RankedMatchSnowBallSettleInfo {
+  uint32 score = 3;
+  uint32 item_num = 4;
+  bool is_new_record = 7;
+  GalleryStopReason reason = 8;
+  uint32 level_id = 13;
+}

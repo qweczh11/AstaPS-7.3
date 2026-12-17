@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "SceneTeamAvatar.proto";
+
+// CmdId: 6295
+message SceneTeamUpdateNotify {
+  repeated SceneTeamAvatar scene_team_avatar_list = 10;
+  bool is_in_mp = 13;
+}

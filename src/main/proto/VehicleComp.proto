@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message VehicleComp {
+  uint32 HGGBDLLKKML = 1;
+  repeated uint32 GFBJFIEOEDC = 2;
+}

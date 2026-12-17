@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "KEKPMGJNGJP.proto";
+import "NOAJPBBKANI.proto";
+import "PIDBEFMELNL.proto";
+
+message _NahidaBirthDetailInfo {
+  KEKPMGJNGJP DMCLFNKACNN = 10;
+  PIDBEFMELNL EELDPMKPINO = 11;
+  NOAJPBBKANI HGCKBNANBAJ = 12;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 8377
+message WeaponAwakenReq {
+  uint32 _awaken_material_count = 1;
+  repeated uint64 item_guid_list = 12;
+  uint64 target_weapon_guid = 13;
+}

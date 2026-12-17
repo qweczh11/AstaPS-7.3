@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondExpressionType.proto";
+
+message _BeyondExpressionInfo {
+  uint32 index = 1;
+  BeyondExpressionType GHCFNNFHJCN = 2;
+  uint32 id = 3;
+}

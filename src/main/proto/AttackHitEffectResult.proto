@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AttackHitEffectResult {
+  float FMJHBFHDJKD = 1;
+  float FMPKEDFDBGK = 2;
+  uint32 KCCHAFNAKOH = 4;
+  float BJAOLMAOJNE = 7;
+  float OAHEFODLNHL = 13;
+  uint32 CAKOOFAPPNK = 14;
+}

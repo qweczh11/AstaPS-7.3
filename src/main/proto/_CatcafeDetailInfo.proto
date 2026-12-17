@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CBOBMGPNCOH.proto";
+import "EIDDECKMGDJ.proto";
+
+message _CatcafeDetailInfo {
+  repeated CBOBMGPNCOH MEFNLPBBKKH = 6;
+  repeated EIDDECKMGDJ CAPJPLAFFME = 13;
+}

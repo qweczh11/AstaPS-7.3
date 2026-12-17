@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "IrodoriChessMapData.proto";
+
+message IrodoriChessLevelData {
+  uint32 open_time = 1;
+  IrodoriChessMapData OGOILKFMAGJ = 2;
+  IrodoriChessMapData MCLHCHAMNPM = 3;
+  uint32 level_id = 4;
+}

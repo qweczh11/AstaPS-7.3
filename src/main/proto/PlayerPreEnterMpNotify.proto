@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 4698
+message PlayerPreEnterMpNotify {
+  enum State {
+    State_INVALID = 0;
+    State_START = 1;
+    State_TIMEOUT = 2;
+  }
+  uint32 uid = 1;
+  PlayerPreEnterMpNotify.State state = 10;
+  string nickname = 11;
+}

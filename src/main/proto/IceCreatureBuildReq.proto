@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AbilityScalarValueEntry.proto";
+import "IceCreatureLimitType.proto";
+import "IceCreaturePlacementPayload.proto";
+import "Vector.proto";
+
+// CmdId: 26840
+message IceCreatureBuildReq {
+  IceCreaturePlacementPayload build_detail = 1;
+  bool NCPHHGEHOCC = 2;
+  Vector rot = 3;
+  repeated AbilityScalarValueEntry global_value_list = 4;
+  uint32 gadget_id = 6;
+  repeated uint64 replace_guid_list = 7;
+  uint32 map_layer_id = 9;
+  Vector pos = 14;
+  IceCreatureLimitType limit_type = 15;
+}

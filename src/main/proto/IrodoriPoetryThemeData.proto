@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message IrodoriPoetryThemeData {
+  uint32 theme_id = 1;
+  uint32 progress = 2;
+  uint32 max_progress = 3;
+  repeated uint32 LHGBDMJENKN = 4;
+  uint32 CMJNIJLLEGG = 5;
+  repeated uint32 LFBFEEAEOAP = 6;
+  uint32 ONJDAPFEKDD = 7;
+}

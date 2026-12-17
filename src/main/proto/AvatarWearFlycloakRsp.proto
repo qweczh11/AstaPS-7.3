@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 541
+message AvatarWearFlycloakRsp {
+  repeated uint64 avatar_guid_list = 10;
+  int32 retcode = 12;
+  repeated uint64 failed_avatar_guid_list = 13;
+  uint32 flycloak_id = 15;
+}

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BJGCLIAOLMP.proto";
+import "KGEIKAELBDG.proto";
+
+message _LostSamachurlDetailInfo {
+  repeated BJGCLIAOLMP CMGBGGCJDLB = 1;
+  repeated KGEIKAELBDG MNEICNPKPAM = 2;
+}

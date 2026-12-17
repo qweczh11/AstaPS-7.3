@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message TreasureSeelieRegionData {
+  uint32 NHOOKNNDFAG = 1;
+  bool is_open = 2;
+  uint32 open_time = 3;
+  uint32 NFBNCJJEHKK = 4;
+  uint32 NBAFCHCPFGJ = 5;
+  uint32 region_id = 6;
+  bool is_done = 7;
+  Vector region_center_pos = 8;
+  float region_radius = 9;
+  uint32 scene_id = 10;
+}

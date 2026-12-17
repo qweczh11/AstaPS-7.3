@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message TrialAvatarActivityRewardDetailInfo {
+  bool passed_dungeon = 2;
+  bool is_can_take_reward = 3;
+  repeated uint32 passed_training_step_list = 6;
+  bool is_avatar_owned = 7;
+  uint32 trial_avatar_index_id = 8;
+  bool is_skip_training = 9;
+  uint32 reward_id = 10;
+  repeated uint32 available_training_step_list = 11;
+  bool received_reward = 15;
+}

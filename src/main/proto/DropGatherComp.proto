@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AMGJJOPGEFN.proto";
+import "GKIAHMHEHMC.proto";
+
+message DropGatherComp {
+  AMGJJOPGEFN GGLCALMBLMN = 1;
+  GKIAHMHEHMC NNCLOGGOHLG = 2;
+}

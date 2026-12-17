@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FungusDetail.proto";
+import "FungusPlotStageDetail.proto";
+import "FungusTrainingDungeonDetail.proto";
+import "FungusTrainingProgressDetail.proto";
+
+message FungusFighterDetailInfo {
+  repeated FungusDetail fungus_detail_list = 1;
+  repeated uint32 NFCINMCGJNJ = 2;
+  repeated uint32 GPJIOPOMABF = 3;
+  repeated FungusPlotStageDetail plot_stage_detail_list = 4;
+  repeated FungusTrainingDungeonDetail training_dungeon_detail_list = 6;
+  repeated FungusTrainingProgressDetail training_dungeon_progress_detail_list = 7;
+  repeated uint32 MNAOLKDCEIP = 8;
+}

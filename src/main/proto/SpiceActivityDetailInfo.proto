@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "SpiceStageData.proto";
+
+message SpiceActivityDetailInfo {
+  repeated SpiceStageData spice_stage_data_list = 1;
+  uint32 ODBJAGAKILB = 2;
+  uint32 LGFCBEBHLOP = 3;
+}

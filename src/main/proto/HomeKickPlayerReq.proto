@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 8588
+message HomeKickPlayerReq {
+  bool is_kick_all = 8;
+  uint32 target_uid = 15;
+}

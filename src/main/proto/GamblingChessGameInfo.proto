@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GamblingChessCardResult.proto";
+
+message GamblingChessGameInfo {
+  float BCJFIBCJJMD = 2;
+  uint32 BGJMABNCEGH = 4;
+  repeated GamblingChessCardResult card_result_list = 5;
+  uint32 DPGJFMABNFK = 6;
+  float FCICMOEHDOK = 7;
+  uint32 _streaming_video_id = 8;
+  uint32 game_id = 10;
+  uint32 GANJGJGNPNC = 11;
+  uint32 BIJBCOAKNAA = 14;
+}

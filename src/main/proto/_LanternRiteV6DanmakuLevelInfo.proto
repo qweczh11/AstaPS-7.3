@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LanternRiteV6DanmakuLevelInfoOuterClass";
+
+message _LanternRiteV6DanmakuLevelInfo {
+  uint32 FINDEPMIEDA = 1;
+  uint32 _round_num = 2;
+  uint32 KCALEDFGBNK = 3;
+  uint32 NDKBIJKKCCP = 7;
+  uint32 EAIBBCADHHL = 8;
+  bool is_succ = 11;
+  uint32 level_id = 12;
+  uint32 KOLMCBLHBOI = 13;
+}

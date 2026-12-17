@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondPlayerTag.proto";
+
+message _BeyondProfileTag {
+  BeyondPlayerTag tag_type = 1;
+  uint32 tag_id = 2;
+  uint64 _level_guid = 3;
+}

@@ -1,0 +1,35 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "TowerCurLevelRecord.proto";
+import "TowerFloorRecord.proto";
+import "TowerMonthlyBrief.proto";
+
+// CmdId: 26403
+message TowerAllDataRsp {
+  enum _TowerSkipFloorState {
+    _TowerSkipFloorState_TOWER_SKIP_FLOOR_STATE_NONE = 0;
+    _TowerSkipFloorState_TOWER_SKIP_FLOOR_STATE_CAN_NOT_SKIP = 1;
+    _TowerSkipFloorState_TOWER_SKIP_FLOOR_STATE_HAS_REWARD = 2;
+    _TowerSkipFloorState_TOWER_SKIP_FLOOR_STATE_TAKEN_REWARD = 3;
+  }
+  repeated TowerFloorRecord tower_floor_record_list = 1;
+  uint32 skip_to_floor_index = 2;
+  uint32 next_schedule_change_time = 3;
+  uint32 IJGILJDDJEA = 4;
+  uint32 commemorative_reward_id = 5;
+  uint32 tower_schedule_id = 6;
+  int32 retcode = 7;
+  bool is_first_interact = 8;
+  bool is_finished_entrance_floor = 9;
+  TowerMonthlyBrief monthly_brief = 10;
+  uint32 NFCMHHIAJDK = 11;
+  TowerCurLevelRecord cur_level_record = 12;
+  map<uint32, uint32> skip_floor_granted_reward_item_map = 13;
+  map<uint32, uint32> floor_open_time_map = 14;
+  uint32 valid_tower_record_num = 15;
+  TowerMonthlyBrief last_schedule_monthly_brief = 297;
+  TowerAllDataRsp._TowerSkipFloorState _tower_skip_floor_state = 1468;
+  uint32 schedule_start_time = 1849;
+}

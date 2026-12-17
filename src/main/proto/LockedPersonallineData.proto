@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message LockedPersonallineData {
+  enum LockReason {
+    LockReason_LEVEL = 0;
+    LockReason_QUEST = 1;
+  }
+  message _QuestParam {
+    uint32 chapter_id = 2;
+    uint32 quest_id = 8;
+  }
+  LockedPersonallineData.LockReason lock_reason = 3;
+  uint32 personal_line_id = 10;
+  oneof param {
+    LockedPersonallineData._QuestParam quest_param = 5;
+    uint32 chapter_id = 13;
+    uint32 level = 15;
+  }
+}

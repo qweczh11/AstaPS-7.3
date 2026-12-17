@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_RogueBallSnapshot.proto";
+
+message _RogueBallLevelInfo {
+  _RogueBallSnapshot snapshot = 1;
+  uint32 _auto_chess_equip_id = 2;
+  _RogueBallSnapshot best_snapshot = 4;
+  uint32 best_score = 5;
+  bool is_finish = 12;
+  uint32 best_cost_time = 14;
+}

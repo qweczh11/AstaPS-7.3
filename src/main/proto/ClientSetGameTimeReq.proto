@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 385
+message ClientSetGameTimeReq {
+  uint32 client_game_time = 1;
+  bool is_force_set = 9;
+  uint32 game_time = 10;
+}

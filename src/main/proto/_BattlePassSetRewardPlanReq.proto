@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 26653
+message _BattlePassSetRewardPlanReq {
+  uint32 _battle_pass_plan = 4;
+  bool _is_no_remind = 15;
+}

@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ShapeBox.proto";
+import "ShapeSphere.proto";
+
+// CmdId: 5415
+message MassiveEntityElementOpBatchNotify {
+  uint32 FFLAIEACEFO = 2;
+  float attack_element_durability = 3;
+  uint32 DKKCGPOOCFL = 9;
+  int32 LONLGPJENGG = 10;
+  int32 IDMDCEPKNEP = 11;
+  int32 entity_type = 14;
+  uint32 attacker_id = 15;
+  oneof check_shape {
+    ShapeBox shape_box = 5;
+    ShapeSphere shape_sphere = 8;
+  }
+}

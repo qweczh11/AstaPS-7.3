@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 27434
+message PrivateChatReq {
+  message _BeyondCostumeShareCode {
+    bytes share_code_data = 8;
+  }
+  message _BeyondLevelShare {
+    uint64 dungeon_guid = 2;
+    string NNBCKPEFHGF = 4;
+  }
+  uint32 target_uid = 3;
+  oneof content {
+    string text = 4;
+    PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;
+    uint32 icon = 13;
+    PrivateChatReq._BeyondLevelShare beyond_level_share = 14;
+  }
+}

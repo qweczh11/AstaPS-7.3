@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 28976
+message _TeamMoonPhaseChangeNotify {
+  uint32 moon_phase_type = 2;
+  uint32 moon_phase_level = 10;
+  uint64 EALICNEIHCH = 12;
+  bool _is_activate_damselette_free_moon_phase = 13;
+  uint32 JFHKIFPOJFE = 14;
+}

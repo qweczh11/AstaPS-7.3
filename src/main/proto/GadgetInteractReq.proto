@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "InterOpType.proto";
+import "ResinCostType.proto";
+
+// CmdId: 27430
+message GadgetInteractReq {
+  bool is_use_condense_resin = 2;
+  uint32 interact_count = 3;
+  uint32 resin_cost_count = 4;
+  bool KNPJCGDIFEH = 5;
+  bool PAEGGEDEPGN = 6;
+  bool PJGKBOIGENO = 7;
+  uint32 gadget_id = 8;
+  uint32 ui_interact_id = 10;
+  uint32 gadget_entity_id = 11;
+  bool BKNCLOBPHLD = 12;
+  ResinCostType resin_cost_type = 13;
+  bool NAFEAONMGMK = 14;
+  InterOpType op_type = 15;
+}

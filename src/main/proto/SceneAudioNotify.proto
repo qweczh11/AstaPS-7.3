@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 4834
+message SceneAudioNotify {
+  enum _SceneAudioBusinessType {
+    _SceneAudioBusinessType_NORMAL = 0;
+    _SceneAudioBusinessType_INSTRUMENT_WIDGET = 1;
+  }
+  repeated uint32 param1 = 2;
+  uint32 source_uid = 3;
+  int32 type = 4;
+  repeated string param3 = 8;
+  repeated float param2 = 10;
+  SceneAudioNotify._SceneAudioBusinessType business_type = 15;
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_FleurFairV2DetailInfoOuterClass";
+
+import "FleurFairV2PhotoInfo.proto";
+import "KHDKBDIDFLD.proto";
+import "PHKAFDBBGLJ.proto";
+
+message _FleurFairV2DetailInfo {
+  FleurFairV2PhotoInfo photo_info = 1;
+  KHDKBDIDFLD HHCLMCNKOAM = 2;
+  PHKAFDBBGLJ music_game_info = 3;
+}

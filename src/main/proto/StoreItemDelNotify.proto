@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "StoreType.proto";
+
+// CmdId: 24623
+message StoreItemDelNotify {
+  repeated uint64 guid_list = 13;
+  StoreType store_type = 14;
+}

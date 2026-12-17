@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AbilityModifierType.proto";
+
+message AbilityIdentifier {
+  uint32 modifier_owner_id = 2;
+  AbilityModifierType modifier_type = 4;
+  uint32 ability_caster_id = 5;
+  uint32 instanced_ability_id = 9;
+  uint32 instanced_modifier_id = 12;
+  int32 local_id = 15;
+}

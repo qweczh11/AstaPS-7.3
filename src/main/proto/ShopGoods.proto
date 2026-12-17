@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondShopGoodsDiscountInfo.proto";
+import "ItemParam.proto";
+
+message ShopGoods {
+  repeated ItemParam cost_item_list = 1;
+  uint32 min_level = 2;
+  uint32 goods_id = 3;
+  uint32 buy_limit = 4;
+  uint32 max_level = 5;
+  uint32 scoin = 6;
+  uint32 mcoin = 7;
+  uint32 hcoin = 8;
+  ItemParam goods_item = 9;
+  uint32 bought_num = 10;
+  uint32 end_time = 11;
+  repeated uint32 pre_goods_id_list = 12;
+  uint32 begin_time = 13;
+  uint32 single_limit = 14;
+  uint32 next_refresh_time = 15;
+  uint32 disable_type = 275;
+  uint32 discount_end_time = 420;
+  bool BMLIJGJODDJ = 462;
+  uint32 CPDEHHNNDME = 514;
+  bool NMLFJJOGOEA = 531;
+  repeated uint32 CDBEANABFEB = 706;
+  uint32 BFOHNHCFKOG = 777;
+  uint32 HJKIKNEADPD = 980;
+  uint32 IDLCNJOBGEP = 1010;
+  repeated BeyondShopGoodsDiscountInfo discount_info_list = 1131;
+  uint32 discount_begin_time = 1611;
+  repeated uint32 JJNALPADFAB = 1622;
+  bool BGPCLBGFJLM = 1917;
+  uint32 HCBHAANFBGP = 1930;
+}

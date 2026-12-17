@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BattlePassUnlockStatus.proto";
+
+message BattlePassRewardTag {
+  uint32 level = 9;
+  uint32 FICDDEGEIIL = 10;
+  uint32 reward_id = 13;
+  BattlePassUnlockStatus unlock_status = 15;
+}

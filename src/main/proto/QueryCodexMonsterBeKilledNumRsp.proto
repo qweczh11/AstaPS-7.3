@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 29720
+message QueryCodexMonsterBeKilledNumRsp {
+  repeated uint32 codex_id_list = 1;
+  repeated uint32 EPMPBOOADMH = 6;
+  repeated uint32 GCGENAKNNFL = 13;
+  int32 retcode = 14;
+}

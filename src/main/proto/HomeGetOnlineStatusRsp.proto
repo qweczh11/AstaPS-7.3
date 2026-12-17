@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "OnlinePlayerInfo.proto";
+
+// CmdId: 1013
+message HomeGetOnlineStatusRsp {
+  int32 retcode = 2;
+  repeated OnlinePlayerInfo player_info_list = 13;
+}

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ItemParam.proto";
+import "_AdventurerStatuePhotoGoalInfo.proto";
+
+message _AdventurerStatueDetailInfo {
+  uint32 DKAJJJCIIPM = 6;
+  repeated ItemParam PBDJNGIFBKI = 7;
+  repeated ItemParam OGGHPEEKIJJ = 8;
+  repeated _AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;
+  uint32 OJFBJDFBFLC = 12;
+  uint32 LCJLOOELJEJ = 13;
+  repeated uint32 open_stage_list = 14;
+}

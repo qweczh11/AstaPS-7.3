@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_EffigyChallengeV5SocialInfoOuterClass";
+
+import "EffigyChallengeV5LevelInfo.proto";
+
+message _EffigyChallengeV5SocialInfo {
+  repeated EffigyChallengeV5LevelInfo level_info_list = 3;
+}

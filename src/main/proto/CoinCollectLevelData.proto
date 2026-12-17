@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CoinCollectTeamInfoData.proto";
+
+message CoinCollectLevelData {
+  uint32 level_id = 1;
+  bool is_level_open = 2;
+  uint32 JBIJIJPCFJD = 3;
+  uint32 JKJKMGCPNPB = 4;
+  uint32 PNMHLGHEOCE = 5;
+  CoinCollectTeamInfoData single_best_team_info = 6;
+  uint32 BPKMNGAMLDI = 7;
+  uint32 ANIONDKIFJH = 8;
+  repeated CoinCollectTeamInfoData double_best_team_info_list = 9;
+  bool CLLOABDLOBL = 10;
+  bool HIMDPKPBPAD = 11;
+  bool GNLJLKFOMLM = 12;
+}

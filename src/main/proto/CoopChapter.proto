@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CoopCg.proto";
+import "CoopPoint.proto";
+import "CoopReward.proto";
+
+message CoopChapter {
+  enum State {
+    State_CLOSE = 0;
+    State_COND_NOT_MEET = 1;
+    State_COND_MEET = 2;
+    State_ACCEPT = 3;
+  }
+  uint32 total_end_count = 3;
+  repeated CoopPoint coop_point_list = 4;
+  CoopChapter.State state = 6;
+  repeated CoopReward coop_reward_list = 7;
+  repeated uint32 CEIGGKOIFAE = 8;
+  repeated CoopCg coop_cg_list = 10;
+  uint32 finished_end_count = 11;
+  repeated uint32 lock_reason_list = 12;
+  map<uint32, uint32> seen_ending_map = 13;
+  repeated uint32 MMPDKGEKFBD = 14;
+  uint32 id = 15;
+}

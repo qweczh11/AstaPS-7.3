@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "WidgetSlotData.proto";
+import "WidgetSlotOp.proto";
+
+// CmdId: 4959
+message WidgetSlotChangeNotify {
+  WidgetSlotData slot = 4;
+  WidgetSlotOp op = 9;
+}

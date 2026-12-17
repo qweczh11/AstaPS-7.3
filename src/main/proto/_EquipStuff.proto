@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "IIIBBLBNKIH.proto";
+
+message _EquipStuff {
+  bool IBDMIKLELKO = 1;
+  bool PAAFFBCLBMD = 2;
+  repeated IIIBBLBNKIH GCCNFAJDJHI = 3;
+}

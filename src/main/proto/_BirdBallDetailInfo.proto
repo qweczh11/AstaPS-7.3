@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "OAMLOHLJCEJ.proto";
+
+message _BirdBallDetailInfo {
+  repeated OAMLOHLJCEJ EKNNAHFIPPO = 1;
+  repeated OAMLOHLJCEJ DCMBFKAGCJD = 2;
+  uint32 LEGDIHAHOIP = 3;
+}

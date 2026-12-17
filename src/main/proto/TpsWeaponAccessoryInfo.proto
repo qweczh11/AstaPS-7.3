@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message TpsWeaponAccessoryInfo {
+  uint32 item_id = 2;
+  uint32 ammunition_type = 5;
+  uint32 current_ammunition = 8;
+  uint32 ammunition_limit = 10;
+}

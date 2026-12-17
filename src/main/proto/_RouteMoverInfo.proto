@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GMDJEFKGECI.proto";
+import "MathQuaternion.proto";
+
+message _RouteMoverInfo {
+  MathQuaternion IJOAMGLOOEM = 1;
+  GMDJEFKGECI ECMIJDGECEC = 2;
+}

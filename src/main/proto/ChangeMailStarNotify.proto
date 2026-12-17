@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 5426
+message ChangeMailStarNotify {
+  bool is_star = 4;
+  repeated uint32 mail_id_list = 7;
+}

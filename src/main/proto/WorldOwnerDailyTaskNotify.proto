@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DailyTaskInfo.proto";
+
+// CmdId: 5059
+message WorldOwnerDailyTaskNotify {
+  uint32 filter_city_id = 1;
+  uint32 finished_daily_task_num = 8;
+  repeated DailyTaskInfo task_list = 10;
+}

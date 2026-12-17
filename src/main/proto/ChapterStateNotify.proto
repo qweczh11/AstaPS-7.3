@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BFBGNLLNDGM.proto";
+import "ChapterState.proto";
+import "IJAHBPBKCEC.proto";
+
+// CmdId: 21288
+message ChapterStateNotify {
+  IJAHBPBKCEC JKGCFCOENPN = 4;
+  uint32 chapter_id = 6;
+  BFBGNLLNDGM HNBMKFCBHNC = 7;
+  ChapterState chapter_state = 8;
+}

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _OneShotDungeonSettleInfo {
+  uint32 level_id = 3;
+  bool is_new_record = 7;
+  uint32 FAHKMBGKJGO = 8;
+  uint32 score = 9;
+  uint32 HEIMPCPGLJA = 11;
+  uint32 IIEEJEDOIAG = 12;
+}

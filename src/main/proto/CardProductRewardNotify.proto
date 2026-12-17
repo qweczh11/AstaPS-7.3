@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24051
+message CardProductRewardNotify {
+  uint32 remain_days = 1;
+  bool LECOMMMLNKO = 3;
+  uint32 hcoin = 5;
+  string product_id = 10;
+}

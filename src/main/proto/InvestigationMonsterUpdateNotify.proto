@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "InvestigationMonster.proto";
+
+// CmdId: 24762
+message InvestigationMonsterUpdateNotify {
+  bool GALHIMDBFDA = 10;
+  InvestigationMonster investigation_monster = 11;
+}

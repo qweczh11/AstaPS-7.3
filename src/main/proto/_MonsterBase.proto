@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CANMDFCGKAA.proto";
+import "CMNPCGOJFDN.proto";
+
+message _MonsterBase {
+  uint32 KOKDJMIMEGI = 1;
+  uint32 JNPKMAJNBMK = 2;
+  float DLAHABKAOGJ = 3;
+  repeated CMNPCGOJFDN OHEIMGBCHHL = 4;
+  CANMDFCGKAA OBHAPJBHFFH = 5;
+}

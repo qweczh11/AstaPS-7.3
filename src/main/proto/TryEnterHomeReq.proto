@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 9707
+message TryEnterHomeReq {
+  bool is_transfer_to_safe_point = 1;
+  uint32 target_point = 6;
+  bool _is_transfer_to_main_house_point = 11;
+  uint32 target_uid = 14;
+}

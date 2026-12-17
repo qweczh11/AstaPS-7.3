@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AMPNIIJLLGI.proto";
+
+message _AutoTimeStopDetailInfo {
+  message LevelInfoEntry {
+    uint32 level_id = 1;
+    bool is_open = 2;
+    bool is_finish = 3;
+    uint32 score = 4;
+    repeated AMPNIIJLLGI PDDOHDJGNBF = 5;
+  }
+  repeated _AutoTimeStopDetailInfo.LevelInfoEntry level_info_list = 1;
+}

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "IDNHENHKHPB.proto";
+
+// CmdId: 8167
+message EnterSceneDoneRsp {
+  IDNHENHKHPB PJEAPEBGLHC = 4;
+  uint32 enter_scene_token = 7;
+  int32 retcode = 8;
+}

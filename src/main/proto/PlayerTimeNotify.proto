@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 29090
+message PlayerTimeNotify {
+  bool is_paused = 2;
+  uint64 player_time = 3;
+  uint64 server_time = 8;
+}

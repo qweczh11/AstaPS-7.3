@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LunchBoxData.proto";
+
+// CmdId: 8180
+message SetUpLunchBoxWidgetReq {
+  LunchBoxData lunch_box_data = 1;
+}

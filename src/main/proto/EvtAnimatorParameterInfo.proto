@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AnimatorParameterValueInfo.proto";
+
+message EvtAnimatorParameterInfo {
+  uint32 entity_id = 6;
+  int32 name_id = 12;
+  bool is_server_cache = 13;
+  AnimatorParameterValueInfo value = 15;
+}

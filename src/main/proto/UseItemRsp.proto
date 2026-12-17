@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 3243
+message UseItemRsp {
+  uint64 target_guid = 1;
+  repeated uint32 _option_idx_list = 6;
+  uint32 option_idx = 7;
+  uint32 item_id = 8;
+  int32 retcode = 11;
+  uint64 guid = 13;
+}

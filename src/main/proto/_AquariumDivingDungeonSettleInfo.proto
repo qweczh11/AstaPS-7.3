@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_AquariumDivingBagDetail.proto";
+import "_AquariumDivingLevelEvent.proto";
+
+message _AquariumDivingDungeonSettleInfo {
+  uint32 KFJNGIHGFMB = 3;
+  _AquariumDivingBagDetail _bag_detail = 4;
+  repeated uint32 _finished_task_id_list = 10;
+  _AquariumDivingLevelEvent CMPECMAMNHB = 11;
+  uint32 LBDMAHLCIGC = 12;
+  uint32 _bait_count = 13;
+  uint32 item_count = 14;
+  uint32 AAAAFDIGFPA = 15;
+}

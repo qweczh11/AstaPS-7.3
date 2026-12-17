@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ThemeParkSimAction.proto";
+
+message _ActionPointsNoCostBuffInfo {
+  ThemeParkSimAction DCNPKDNJCHB = 1;
+}

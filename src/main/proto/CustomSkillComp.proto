@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ABECDLMHKEK.proto";
+
+message CustomSkillComp {
+  repeated ABECDLMHKEK DALCHAEGJOD = 1;
+  repeated ABECDLMHKEK INBLPMLCLLN = 2;
+  repeated int32 ANKDPKDIOPM = 3;
+}

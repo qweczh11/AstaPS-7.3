@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _BadgetBattleSettleInfo {
+  uint32 level_id = 2;
+  uint32 score = 3;
+  bool is_new_record = 7;
+  repeated uint32 FFAMLJOIGKH = 9;
+  uint32 difficulty = 12;
+}

@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "VintageMarketDealInfo.proto";
+import "VintageMarketStoreInfo.proto";
+
+message VintageMarketInfo {
+  bool HIOHKBAPEHL = 1;
+  VintageMarketDealInfo deal_info = 2;
+  bool HICLCMCJNHH = 3;
+  map<uint32, bool> bargain_info_map = 4;
+  bool CFFECBKCBFM = 5;
+  uint32 CDBKIGJIJJA = 6;
+  repeated VintageMarketStoreInfo open_store_list = 7;
+  repeated uint32 PACEKHJMGPD = 8;
+  bool FCGNOAGBGLC = 9;
+  bool LDDCAOEGBBB = 10;
+  repeated uint32 ANDKDDOJCEI = 11;
+  repeated uint32 KHEPMKIPOEB = 12;
+  uint32 NEEADNNICAK = 13;
+  uint32 OGHKBPBCDJC = 14;
+  repeated uint32 BBBGMPCBDEE = 15;
+  bool JLBCEGONBOE = 16;
+  bool MFKLLPGEMIN = 17;
+  bool DHPHBDKKABK = 18;
+  repeated uint32 ADKOMLOGFGN = 19;
+  uint32 DFPNPHCEEAF = 20;
+  uint32 FGPJDIOICPK = 21;
+  uint32 IKNEDFNNNDE = 22;
+}

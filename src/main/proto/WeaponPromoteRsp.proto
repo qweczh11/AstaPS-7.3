@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 373
+message WeaponPromoteRsp {
+  uint32 old_promote_level = 1;
+  uint64 target_weapon_guid = 5;
+  uint32 cur_promote_level = 11;
+  int32 retcode = 12;
+}

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Shop.proto";
+
+// CmdId: 23700
+message _GetShopBatchRsp {
+  int32 retcode = 2;
+  repeated Shop _shop_list = 5;
+}

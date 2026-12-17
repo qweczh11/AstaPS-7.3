@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "OINNNOOAODN.proto";
+import "Uint32Pair.proto";
+import "_AquariumDivingLevelEvent.proto";
+import "_AquariumDivingTaskInfo.proto";
+
+message _AquariumDetailInfo {
+  repeated Uint32Pair item_count_list = 1;
+  uint32 KMMIKECIIAF = 2;
+  uint32 CBEBICBPDGC = 3;
+  repeated uint32 MCHPEIBOEOL = 4;
+  repeated Uint32Pair PPMBCKEPCMJ = 5;
+  uint32 HGDDHIDOFFF = 6;
+  uint32 BHFKKOGJGKD = 7;
+  bool OJNMBOLAHHF = 8;
+  bool MMMPKHGIJKH = 9;
+  uint32 stage_id = 10;
+  bool GALEHNIBMOL = 11;
+  uint32 FHDGAKBCEPM = 12;
+  repeated uint32 HJJDCHBELMA = 13;
+  repeated uint32 GFGEGGNGGLC = 14;
+  repeated _AquariumDivingTaskInfo task_list = 15;
+  bool BBPALEEABIK = 426;
+  repeated OINNNOOAODN EMLEOALMCHI = 1042;
+  repeated uint32 DKDFHBGFAKI = 1269;
+  uint32 JKKIAEIHKFG = 1558;
+  repeated uint32 MEIPOGDIPPO = 1628;
+  repeated uint32 NOKPGNHKJIG = 1905;
+  repeated _AquariumDivingLevelEvent JPIMAPKOABJ = 1919;
+}

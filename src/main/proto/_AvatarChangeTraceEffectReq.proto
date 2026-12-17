@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 22468
+message _AvatarChangeTraceEffectReq {
+  uint32 _trace_effect_id = 11;
+  uint64 avatar_guid = 13;
+}

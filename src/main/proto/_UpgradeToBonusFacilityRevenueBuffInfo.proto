@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Uint32Pair.proto";
+
+message _UpgradeToBonusFacilityRevenueBuffInfo {
+  bool GPODNNIJAMG = 4;
+  repeated Uint32Pair FEJFMEBGMNI = 6;
+  uint32 DDGCCCMNDOH = 7;
+}

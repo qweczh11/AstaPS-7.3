@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_MonsterChessV2CombatDetailOuterClass";
+
+message _MonsterChessV2CombatDetail {
+  uint32 AEBHHNJKEAG = 3;
+  bool _is_infinite = 5;
+  uint32 FFODDIDBMFL = 7;
+  uint32 _cur_round_num = 8;
+  uint32 DFHPINAFIPK = 11;
+  uint32 CNNJHHDOJGG = 14;
+  uint32 DCOEEILJOKF = 15;
+}

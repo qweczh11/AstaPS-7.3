@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DealAddFriendResultType.proto";
+
+// CmdId: 22967
+message DealAddFriendReq {
+  DealAddFriendResultType deal_add_friend_result = 4;
+  uint32 target_uid = 9;
+}

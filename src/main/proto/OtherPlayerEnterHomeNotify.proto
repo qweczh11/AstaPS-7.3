@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 29433
+message OtherPlayerEnterHomeNotify {
+  enum Reason {
+    Reason_INVALID = 0;
+    Reason_ENTER = 1;
+    Reason_LEAVE = 2;
+  }
+  string nickname = 7;
+  OtherPlayerEnterHomeNotify.Reason reason = 8;
+}

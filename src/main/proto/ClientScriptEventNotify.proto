@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 7754
+message ClientScriptEventNotify {
+  uint32 event_type = 2;
+  uint32 target_entity_id = 3;
+  repeated int32 param_list = 7;
+  uint32 source_entity_id = 10;
+}

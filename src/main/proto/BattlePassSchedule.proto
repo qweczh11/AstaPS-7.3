@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BattlePassCycle.proto";
+import "BattlePassProduct.proto";
+import "BattlePassRewardTag.proto";
+import "BattlePassUnlockStatus.proto";
+import "_BattlePassRewardPlanOption.proto";
+
+message BattlePassSchedule {
+  BattlePassCycle cur_cycle = 1;
+  uint32 cur_cycle_points = 2;
+  uint32 paid_platform_flags = 3;
+  uint32 point = 4;
+  BattlePassProduct product_info = 5;
+  repeated _BattlePassRewardPlanOption _reward_plan_option_list = 6;
+  uint32 end_time = 7;
+  bool is_extra_paid_reward_taken = 8;
+  BattlePassUnlockStatus unlock_status = 9;
+  uint32 begin_time = 10;
+  bool is_viewed = 11;
+  bool is_copy_reward_preference_to_all_schedule = 12;
+  uint32 schedule_id = 13;
+  uint32 level = 14;
+  repeated BattlePassRewardTag reward_taken_list = 15;
+}

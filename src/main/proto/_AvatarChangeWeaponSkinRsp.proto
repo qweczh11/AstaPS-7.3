@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24526
+message _AvatarChangeWeaponSkinRsp {
+  repeated uint64 failed_avatar_guid_list = 1;
+  uint32 weapon_skin_id = 3;
+  int32 retcode = 7;
+  repeated uint64 avatar_guid_list = 8;
+}

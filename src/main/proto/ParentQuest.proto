@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ChildQuest.proto";
+import "FleurFairGallerySettleInfo.proto";
+import "InferencePageInfo.proto";
+import "ParentQuestRandomInfo.proto";
+
+message ParentQuest {
+  repeated ChildQuest child_quest_list = 1;
+  uint32 accept_time = 2;
+  repeated int32 quest_var = 3;
+  uint32 quest_var_seq = 4;
+  repeated InferencePageInfo inference_page_list = 5;
+  bool _is_focus_mode = 6;
+  bool is_random = 7;
+  repeated FleurFairGallerySettleInfo ENNDOGFHAEF = 8;
+  bool APPABOMMLEG = 9;
+  uint32 parent_quest_id = 10;
+  bool is_finished = 11;
+  ParentQuestRandomInfo random_info = 13;
+  uint32 parent_quest_state = 14;
+  map<uint32, uint32> time_var_map = 15;
+  string video_key_1 = 804;
+  string video_key_2 = 1140;
+}

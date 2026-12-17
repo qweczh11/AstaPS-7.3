@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AddNoGachaAvatarCardTransferItem.proto";
+
+// CmdId: 3005
+message AddNoGachaAvatarCardNotify {
+  uint32 reason = 1;
+  uint32 initial_level = 2;
+  uint32 item_id = 3;
+  repeated AddNoGachaAvatarCardTransferItem transfer_item_list = 5;
+  uint32 avatar_id = 9;
+  bool is_transfer_to_item = 11;
+  uint32 initial_promote_level = 13;
+}

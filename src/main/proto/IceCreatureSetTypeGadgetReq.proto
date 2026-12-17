@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "IceCreatureAutoReplace.proto";
+
+// CmdId: 29930
+message IceCreatureSetTypeGadgetReq {
+  uint32 gadget_id = 5;
+  IceCreatureAutoReplace auto_replace = 6;
+  uint32 type = 10;
+}

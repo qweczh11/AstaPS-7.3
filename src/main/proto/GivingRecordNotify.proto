@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GivingRecord.proto";
+
+// CmdId: 20994
+message GivingRecordNotify {
+  repeated GivingRecord giving_record_list = 15;
+}

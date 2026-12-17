@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message EnmityComp {
+  uint32 NFHHGLKKEOF = 1;
+  repeated uint32 JBBLOLDAFBE = 2;
+  repeated uint32 DABLIOGDMIH = 3;
+}

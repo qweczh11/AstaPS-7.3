@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AJNIOEOHFLJ.proto";
+import "QueryFilter.proto";
+import "Vector.proto";
+import "Vector3Int.proto";
+
+// CmdId: 2357
+message QueryPathReq {
+  enum OptionType {
+    OptionType_OPTION_NONE = 0;
+    OptionType_OPTION_NORMAL = 1;
+    OptionType_OPTION_FIRST_CAN_GO = 2;
+    OptionType_OPTION_FIRST_CAN_GO_SUCCESS_ONLY = 3;
+  }
+  Vector3Int MCOEPKEBJLG = 1;
+  Vector3Int IELPBOALNCM = 3;
+  uint32 scene_id = 4;
+  AJNIOEOHFLJ NOIMEEMBFBK = 7;
+  Vector source_pos = 8;
+  repeated Vector destination_pos = 9;
+  QueryFilter filter = 10;
+  int32 query_id = 14;
+  QueryPathReq.OptionType query_type = 15;
+}

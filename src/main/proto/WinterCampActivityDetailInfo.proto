@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ItemParam.proto";
+import "WinterCampRaceStageInfo.proto";
+import "WinterCampStageInfo.proto";
+
+message WinterCampActivityDetailInfo {
+  bool is_content_closed = 1;
+  WinterCampStageInfo explore_info = 2;
+  WinterCampStageInfo battle_info = 3;
+  repeated WinterCampRaceStageInfo race_info_list = 4;
+  repeated uint32 NLJPALKLBMN = 5;
+  repeated uint32 KLMHMAKMDMM = 6;
+  repeated uint32 CBADHEACHFL = 7;
+  repeated ItemParam used_item_list = 8;
+}

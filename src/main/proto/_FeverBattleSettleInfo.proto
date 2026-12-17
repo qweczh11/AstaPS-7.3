@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _FeverBattleSettleInfo {
+  uint32 difficulty = 6;
+  uint32 level_id = 7;
+  bool is_new_record = 11;
+  uint32 score = 15;
+}

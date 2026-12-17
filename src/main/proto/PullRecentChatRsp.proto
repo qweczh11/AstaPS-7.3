@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ChatInfo.proto";
+
+// CmdId: 21887
+message PullRecentChatRsp {
+  repeated ChatInfo chat_info = 3;
+  int32 retcode = 12;
+}

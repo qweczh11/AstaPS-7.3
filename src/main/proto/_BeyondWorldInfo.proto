@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _BeyondWorldInfo {
+  uint32 JNIDLFJNFJP = 1;
+  repeated uint64 ANJFIEMIBLD = 2;
+}

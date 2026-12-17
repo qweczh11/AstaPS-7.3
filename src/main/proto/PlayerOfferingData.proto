@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_OfferingPariDetailData.proto";
+
+message PlayerOfferingData {
+  uint32 level = 2;
+  map<uint32, uint32> NNDCBFEDDNA = 4;
+  uint32 offering_id = 7;
+  repeated uint32 taken_level_reward_list = 8;
+  bool is_first_interact = 13;
+  bool is_new_max_level = 15;
+  oneof detail {
+    _OfferingPariDetailData offering_pari_detail_data = 1511;
+  }
+}

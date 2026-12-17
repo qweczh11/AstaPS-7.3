@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "OpType.proto";
+
+// CmdId: 29822
+message UpdateAbilityCreatedMovingPlatformNotify {
+  uint32 entity_id = 3;
+  OpType op_type = 4;
+}

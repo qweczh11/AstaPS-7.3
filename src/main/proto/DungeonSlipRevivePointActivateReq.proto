@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 4306
+message DungeonSlipRevivePointActivateReq {
+  uint32 slip_revive_point_id = 10;
+}

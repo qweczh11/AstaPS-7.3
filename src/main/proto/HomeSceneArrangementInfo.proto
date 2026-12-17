@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeBlockArrangementInfo.proto";
+import "HomeBlockPlaceInfo.proto";
+import "HomeFurnitureData.proto";
+import "Vector.proto";
+
+message HomeSceneArrangementInfo {
+  bool NMLBGLGGDLM = 1;
+  uint32 comfort_value = 2;
+  Vector born_pos = 3;
+  uint32 scene_id = 4;
+  repeated HomeFurnitureData MIACKHOKGAM = 5;
+  bool IOFGNEANKOJ = 6;
+  Vector JLGFNAEABOA = 8;
+  repeated HomeFurnitureData KDJKDGOCICI = 9;
+  Vector born_rot = 10;
+  Vector djinn_pos = 11;
+  uint32 tmp_version = 12;
+  HomeFurnitureData main_house = 13;
+  uint32 bgm_id = 14;
+  repeated HomeBlockArrangementInfo block_arrangement_info_list = 15;
+  repeated HomeBlockPlaceInfo block_place_pos_list = 624;
+  Vector AMAGFMEMMFD = 738;
+}

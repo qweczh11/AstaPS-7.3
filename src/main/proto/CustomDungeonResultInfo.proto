@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ChallengeBrief.proto";
+import "CustomDungeonFinishType.proto";
+
+message CustomDungeonResultInfo {
+  bool is_arrive_finish = 1;
+  uint64 dungeon_guid = 2;
+  bool is_liked = 3;
+  uint32 time_cost = 8;
+  CustomDungeonFinishType finish_type = 10;
+  bool is_stored = 11;
+  repeated ChallengeBrief child_challenge_list = 12;
+  uint32 got_coin_num = 15;
+}

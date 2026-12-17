@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 7603
+message GachaWishRsp {
+  uint32 gacha_schedule_id = 4;
+  uint32 wish_item_id = 9;
+  uint32 wish_max_progress = 10;
+  uint32 gacha_type = 12;
+  int32 retcode = 13;
+  uint32 wish_progress = 14;
+}

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ActivityScheduleInfo.proto";
+
+// CmdId: 23215
+message ActivityScheduleInfoNotify {
+  repeated ActivityScheduleInfo activity_schedule_list = 7;
+  uint32 remain_fly_sea_lamp_num = 10;
+}

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 1494
+message TowerSurrenderReq {
+  bool is_reconfigure_party = 14;
+}

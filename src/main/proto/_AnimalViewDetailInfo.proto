@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "IHHGJEEDKMP.proto";
+
+message _AnimalViewDetailInfo {
+  repeated IHHGJEEDKMP IBPBBPMAHIN = 1;
+}

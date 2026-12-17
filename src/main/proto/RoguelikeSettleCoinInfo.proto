@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message RoguelikeSettleCoinInfo {
+  uint32 IDBCOKOOOAK = 1;
+  uint32 LKHNGNJHFNO = 2;
+  uint32 IHNPLIHGJAD = 3;
+}

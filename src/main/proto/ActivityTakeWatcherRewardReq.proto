@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 8458
+message ActivityTakeWatcherRewardReq {
+  uint32 watcher_id = 2;
+  uint32 activity_id = 3;
+}

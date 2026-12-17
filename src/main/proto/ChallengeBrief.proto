@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message ChallengeBrief {
+  bool is_success = 1;
+  uint32 challenge_id = 6;
+  uint32 challenge_index = 7;
+  uint32 cur_progress = 13;
+}

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondPlayerOnlineState.proto";
+import "BeyondPlayerWorldType.proto";
+import "_BydPlayerDetailOnlineInfo.proto";
+
+message _BeyondPlayerInfo {
+  uint32 uid = 1;
+  BeyondPlayerOnlineState online_state = 2;
+  BeyondPlayerWorldType world_type = 3;
+  oneof detail {
+    _BydPlayerDetailOnlineInfo byd_player_detail_online_info = 11;
+  }
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _ActivityMultiCharacterDetailInfo {
+  message StageInfoEntry {
+    uint32 stage_id = 1;
+    bool is_finished = 2;
+    bool is_open = 3;
+    uint32 GLKNFFOONOK = 4;
+    uint32 difficulty = 5;
+  }
+  repeated _ActivityMultiCharacterDetailInfo.StageInfoEntry stage_info_list = 1;
+}

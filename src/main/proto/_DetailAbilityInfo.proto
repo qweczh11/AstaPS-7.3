@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AbilityString.proto";
+
+message _DetailAbilityInfo {
+  int32 modifier_local_id = 1;
+  AbilityString parent_ability_name = 2;
+  uint32 instanced_ability_id = 3;
+  uint32 caster_id = 7;
+  uint32 instanced_modifier_id = 12;
+  int32 local_id = 13;
+}

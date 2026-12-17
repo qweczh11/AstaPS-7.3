@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_EffigyChallengeV5SettleInfoOuterClass";
+
+message _EffigyChallengeV5SettleInfo {
+  uint32 cost_time = 1;
+  bool PKCIFBOIMAC = 4;
+  repeated uint32 EHPOPNACDFI = 6;
+  bool is_new_record = 7;
+  uint32 difficulty_id = 9;
+  uint32 AIFAMCHPBOP = 12;
+  repeated uint32 player_uid_list = 14;
+  repeated uint32 AOJIFPFDKDJ = 15;
+}

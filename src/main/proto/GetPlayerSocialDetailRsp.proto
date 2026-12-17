@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "SocialDetail.proto";
+
+// CmdId: 25603
+message GetPlayerSocialDetailRsp {
+  SocialDetail detail_data = 6;
+  uint32 param = 7;
+  int32 retcode = 15;
+}

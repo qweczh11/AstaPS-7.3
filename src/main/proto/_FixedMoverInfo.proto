@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MathQuaternion.proto";
+import "Vector.proto";
+
+message _FixedMoverInfo {
+  Vector CDINHMFKANH = 1;
+  Vector BBEPGIAAONJ = 2;
+  float AIIHGBOHJBL = 3;
+  MathQuaternion LHMDNFLEJLL = 4;
+}

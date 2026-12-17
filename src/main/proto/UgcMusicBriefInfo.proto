@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_MusicGameSocial.proto";
+
+message UgcMusicBriefInfo {
+  uint32 note_count = 1;
+  uint32 DIFKFDIOLLP = 2;
+  uint32 music_id = 3;
+  string creator_nickname = 4;
+  bool is_published = 5;
+  uint32 save_time = 6;
+  uint64 import_from_ugc_guid = 7;
+  bool is_psn_platform = 8;
+  uint32 version = 9;
+  uint32 OCGJEIMHPKN = 10;
+  bool is_played = 11;
+  uint64 ugc_guid = 12;
+  uint32 publish_time = 13;
+  uint32 max_score = 14;
+  bool is_changed_after_publish = 15;
+  uint32 star_level = 383;
+  repeated uint32 after_save_note_counts = 470;
+  repeated uint32 before_save_note_counts = 955;
+  uint32 NGIGHBFGLLO = 1080;
+  uint32 save_page_type = 1176;
+  _MusicGameSocial social = 1206;
+  uint32 key_count = 1476;
+  repeated uint32 _beatmap_category_id_list = 1759;
+  uint32 time_line_edit_seconds = 1814;
+  uint32 real_time_edit_seconds = 2042;
+}
